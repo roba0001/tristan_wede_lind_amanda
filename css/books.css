@@ -1,0 +1,107 @@
+.page_books {
+    display: flex;
+    flex-direction: column;
+
+    #books {
+        padding: 1rem;
+        padding-bottom: 0;
+
+        section {
+            display: flex;
+            flex-direction: column;
+            font-family: var(--paragraphFont);
+            padding: 1rem 0;
+            border-bottom: 1px var(--headerColor) solid;
+
+            img {
+                padding-bottom: 1rem;
+                align-self: center;
+            }
+
+            .tagline_year {
+                display: flex;
+                gap: 0.5rem;
+                margin-bottom: 0.5rem;
+
+                :first-child {
+                    font-weight: bold;
+                }
+            }
+
+            @media (max-width: 1024px) {
+                &:last-child {
+                    border: none;
+                    padding-bottom: 0;
+                }
+
+            }
+
+        }
+
+    }
+
+
+    a {
+        display: flex;
+        flex-direction: column;
+
+        .up_arrow {
+            align-self: flex-end;
+            max-width: 100%;
+            padding: 1rem;
+        }
+    }
+}
+
+/* ---------------- SMALL TABLET ----------------*/
+@media (min-width: 650px) {
+    .page_books #books section {
+        /* background-color: red; */
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto 1fr;
+        gap: 0.5rem;
+
+        img {
+            grid-column: 2;
+            grid-row: 1/-1;
+        }
+
+        h3 {
+            grid-column: 1;
+            grid-row: 1;
+        }
+
+        .tagline_year {
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        p {
+            grid-column: 1;
+            grid-row: 3;
+        }
+    }
+}
+
+@media (min-width: 1024px) {
+    section #books {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto 1fr;
+        gap: 1rem;
+    }
+
+    .page_books {
+        #books {
+
+            section,
+            &:last-child {
+                border: 1px var(--headerColor) solid;
+                border-radius: 0.5rem;
+                padding: 1rem;
+
+            }
+        }
+    }
+}

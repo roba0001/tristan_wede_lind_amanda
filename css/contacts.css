@@ -1,0 +1,159 @@
+.page_contact {
+    display: flex;
+    flex-direction: column;
+
+
+    section {
+        padding: 0 1rem;
+
+        > :first-child {
+            border-bottom: 1px var(--headerColor) solid;
+            padding-bottom: 1rem;
+        }
+
+        article {
+            display: flex;
+            flex-direction: column;
+            margin: 1rem 0;
+            font-weight: 300;
+
+            h3 {
+                margin-bottom: 0.5rem;
+            }
+
+            a {
+                font-family: var(--paragraphFont);
+                text-decoration: none;
+            }
+
+            img {
+                max-width: 50%;
+                align-self: center;
+                border-radius: 100%;
+            }
+
+            p {
+                display: flex;
+                gap: 0.1rem;
+            }
+        }
+    }
+
+    form {
+        padding: 0 1rem;
+        font-family: var(--paragraphFont);
+
+        fieldset {
+            padding: 1rem;
+            border-radius: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+
+            legend {
+                padding: 0.5rem;
+            }
+            
+            div {
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+            }
+
+            button {
+                width: fit-content;
+                background-color: var(--btnColor);
+                font-size: 1rem;
+                color: white;
+                padding: 0.5rem 1rem;
+                border-radius: 0.5rem;
+                border: 1px solid var(--btnColor);
+            }
+        }
+    }
+
+    .conference_photo {
+        display: none;
+    }
+
+
+    a {
+        display: flex;
+        flex-direction: column;
+
+        .up_arrow {
+            align-self: flex-end;
+            max-width: 100%;
+            padding: 1rem;
+        }
+    }
+
+}
+
+@media (min-width: 650px) {
+    .page_contact {
+
+        section {
+            display: flex;
+            flex-direction: column;
+
+            article {
+                display: flex;
+                flex-direction: row;
+                gap: 1rem;
+
+                img {
+                    width: 7rem;
+                }
+
+                .contact_phone {
+                    display: flex;
+                    flex-direction: row;
+                    gap: 0.5rem;
+                }
+            }
+        }
+    }
+
+    form button {
+        margin-left: 2rem;
+    }
+
+}
+
+/* ---------------- BIG TABLET ----------------*/
+@media (min-width: 770px) {
+
+    .contact_grid {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: 1fr auto;
+        padding: 0.5rem 1rem;
+
+        .conference_photo {
+            display: block;
+            width: 100%;
+            height: none;
+            grid-column: 2;
+            grid-row: 1/-1;
+        }
+
+    }
+}
+
+/* ---------------- DESKTOP ----------------*/
+@media (min-width: 1024px) {
+
+    .contact_grid section {
+
+        > :first-child,
+        #booking {
+            border: 1px var(--headerColor) solid;
+            border-radius: 0.5rem;
+            padding: 1rem;
+
+        
+
+        }
+    }
+}

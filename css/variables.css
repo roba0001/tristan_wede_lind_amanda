@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+:root {
+    /* colors */
+    --headerFooterBg: #0c4c6d; /* blue darker */
+    --navBg: #0072a1; /* blue lighter */
+    --mainBgColor: #fffdea; /* yellow light */
+    --headerColor: #fdd247; /* yellow medium */
+    --btnColor: #85440e; /* yellow darker */
+
+
+    /* fonts */
+    --mainHeaderFont: "Poppins";
+    --secondaryHeaderFont: "Roboto Mono";
+    --paragraphFont: "Nunito Sans";
+
+    /* sizes */
+}

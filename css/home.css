@@ -1,0 +1,136 @@
+.new_release {
+    background-color: var(--headerColor);
+    padding: 0.5rem 1rem;
+    display: grid;
+    gap: 1rem;
+    align-items: center;
+
+    h2,
+    p,
+    button {
+        font-family: var(--paragraphFont);
+    }
+
+    button {
+        background-color: var(--btnColor);
+        width: fit-content;
+        font-size: 1rem;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        border: 1px solid var(--btnColor);
+        margin-bottom: 1rem;
+    }
+
+    h2 {
+        font-size: 1.35rem;
+        font-style: italic;
+        text-align: center;
+        padding: 0 0.5rem;
+    }
+
+    div {
+        text-align: center;
+    }
+
+    img {
+        border-radius: 1rem;
+        margin: auto;
+    }
+}
+
+.homepage_grid {
+    padding: 1rem;
+
+    .books_aside {
+        display: none;
+    }
+
+
+    .text_wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        font-family: var(--paragraphFont);
+
+        blockquote {
+            background-color: var(--navBg);
+            border-radius: 1rem;
+            padding: 0.5rem 1rem;
+            color: white;
+            display: flex;
+            flex-direction: column;
+
+            &>p {
+                font-style: italic;
+                margin-bottom: 0.75rem;
+                text-align: center;
+            }
+
+            cite.cite {
+                font-style: normal;
+                text-align: end;
+            }
+        }
+
+    }
+}
+
+/* ---------------- SMALL TABLET ----------------*/
+@media (min-width: 650px) {
+    .new_release {
+        grid-template-columns: 5fr 1fr;
+
+        >div {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        button {
+            width: 20rem;
+        }
+    }
+}
+
+/* ---------------- BIG TABLET ----------------*/
+@media (min-width: 770px) {
+    .homepage_grid {
+        display: grid;
+        grid-template-columns: 5fr 1fr;
+        gap: 2rem;
+
+        .books_aside {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+
+            .desktop_books {
+                display: none;
+            }
+        }
+
+
+    }
+}
+
+/* ---------------- DESKTOP ----------------*/
+@media (min-width: 1024px) {
+    .homepage_grid {
+
+        .books_aside {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 1rem;
+
+            .desktop_books {
+                display: block;
+            }
+
+        }
+
+    }
+}

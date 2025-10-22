@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css"> -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/on_tour.js"></script>
+    <script type="module" src="js/books.js"></script>
+    <script type="module" src="js/swap_page.js"></script>
+    <title>Tristan Wede Lind / Home</title>
+</head>
+
+<body>
+    <header class="main_header">
+        <img class="header_img" src="imgs/lind.png" alt="Tristan Wede Lind">
+        <div>
+            <h1>Tristan Wede Lind</h1>
+            <h2>Web Developer and Author</h2>
+        </div>
+        <select name="languageSelector" id="languageSelector">
+            <option value="en">EN</option>
+            <option value="da">DA</option>
+            <option value="no">N0</option>
+            <option value="is">IS</option>
+        </select>
+    </header>
+
+    <!-- can nav be outside header or body -->
+
+    <main>
+        <nav>
+            <a data-page="page_home" class="currentPage" href="#">Home</a>
+            <a data-page="page_on_tour" href="#">On Tour</a>
+            <a data-page="page_books" href="#">Books</a>
+            <a data-page="page_contact" href="#">Contact</a>
+        </nav>
+
+        <!-- ############ HOME PAGE ################-->
+        <section class="page page_home">
+            <section class="new_release">
+                <div>
+                    <button class="newReleaseBtn">NEW RELEASE</button>
+                    <div>
+                        <h2>Advanced PHP From Zero to Hero </h2>
+                        <p>&#169; 2023 KEA Publishing</p>
+                    </div>
+                </div>
+                <img src="imgs/book_php_preview.png" alt="PHP book">
+            </section>
+            <div class="homepage_grid">
+                <section class="text_wrapper">
+                    <p>
+                        A Copenhagen native, Tristan Wede Lind has established himself as a leading authority in web
+                        development,
+                        captivating audiences worldwide with his profound knowledge of various technologies and
+                        methodologies.
+                        With a career spanning over two decades, Lind has honed his skills working for industry giants,
+                        where he contributed to cutting-edge projects that pushed the boundaries of web development.
+                    </p>
+                    <p>
+                        Lind's latest achievements showcase his commitment to advancing the field.
+                        Through meticulous research and hands-on experience, he has developed novel approaches to web
+                        design,
+                        user experience optimization, and responsive development, ensuring that websites and
+                        applications deliver
+                        immersive and intuitive experiences across devices.
+                    </p>
+                    <p>
+                        As an accomplished author, Lind has authored numerous critically acclaimed books that serve as
+                        essential
+                        guides for aspiring web developers and industry professionals alike. His publications, revered
+                        for their
+                        clarity, depth, and practicality, have garnered widespread acclaim and have been translated into
+                        multiple
+                        languages, solidifying his reputation as an influential figure in the global web development
+                        community.
+                    </p>
+                    <blockquote>
+                        <p>
+                            Tristan Wede Lind's books on web development are an invaluable resource for both novices
+                            and seasoned professionals. His comprehensive yet accessible approach demystifies complex
+                            concepts,
+                            providing practical guidance that translates directly into real-world success. Lind's
+                            expertise
+                            shines through in every page, making his works an indispensable addition to any developer's
+                            library.
+                        </p>
+                        <cite class="cite">The Tech Tribune</cite>
+                    </blockquote>
+                    <p>
+                        In addition to his professional accomplishments, Lind is known for his dedication to sharing his
+                        expertise through conferences, workshops, and online platforms. As a sought-after speaker,
+                        he has enlightened audiences with his insightful talks, empowering developers to embrace
+                        emerging technologies and adapt to the ever-evolving digital landscape.
+                    </p>
+                </section>
+                <section class="books_aside">
+                    <article>
+                        <img src="imgs/book_css.png" alt="CSS for Developers book cover">
+                        <h3>CSS for Developers</h3>
+                        <p>A Visual Journey</p>
+                        <p class="book_aside_year">2022</p>
+                    </article>
+                    <article>
+                        <img src="imgs/book_js.png" alt="Advanced JavaScript book cover">
+                        <h3>Advanced JavaScript</h3>
+                        <p>Frameworkless</p>
+                        <p class="book_aside_year">2021</p>
+                    </article>
+                    <article class="desktop_books">
+                        <img src="imgs/book_html.png" alt="Semantic HTML book cover">
+                        <h3>Semantic HTML</h3>
+                        <p>Foundation of the Web</p>
+                        <p class="book_aside_year">2019</p>
+                    </article>
+                    <article class="desktop_books">
+                        <img src="imgs/book_programming.png" alt="asic Programming book cover">
+                        <h3>Basic Programming</h3>
+                        <p>Algorithms and Beyond</p>
+                        <p class="book_aside_year">2017</p>
+                    </article>
+                </section>
+            </div>
+        </section>
+
+        <!-- ############ ON TOUR PAGE ################-->
+        <section class="page page_on_tour hidden">
+            <header class="page_header">
+                <h2>On tour</h2>
+            </header>
+            <img class="tour_photo_small" src="imgs/tristan_640.jpg" alt="Conference photo">
+            <img class="tour_photo_big" src="imgs/tristan_1280.jpg" alt="Conference photo">
+            <section id="tour_info">
+
+            </section>
+            <a href="#"><img class="up_arrow" src="imgs/up-arrow.png" alt="Up arrow"></a>
+        </section>
+
+
+        <!-- ############ BOOKS PAGE ################-->
+        <section class="page page_books hidden">
+            <header class="page_header">
+                <h2>Books</h2>
+            </header>
+
+            <section id="books">
+
+            </section>
+            <a href="#"><img class="up_arrow" src="imgs/up-arrow.png" alt="Up arrow"></a>
+        </section>
+
+        <!-- ############ CONTACTS PAGE ################-->
+        <section class="page page_contact hidden">
+            <header class="page_header">
+                <h2>Contacts</h2>
+            </header>
+            <div class="contact_grid">
+                <section>
+                    <article>
+                        <img src="imgs/victoria.png" alt="Victoria">
+                        <div>
+                            <h3>Publishing</h3>
+                            <p>Victoria Marsh (Editor)</p>
+                            <a href="mailto:victoriamarsh@keapublishing.com">victoriamarsh@keapublishing.com</a>
+                            <p class="contact_phone">Phone: <a href="tel:004407975020028">(+44) 079 7502 0028</a></p>
+                        </div>
+
+                    </article>
+                    <div id="booking">
+                        <article>
+                            <img src="imgs/elly.png" alt="Elly">
+                            <div>
+                                <h3>Booking</h3>
+                                <p>Elly Houthuijzen (Agent)</p>
+                                <a href="mailto:elly@houthuijzen.com">elly@houthuijzen.com</a>
+                                <p class="contact_phone">Phone: <a href="tel:00310642821232">(+31) 06-42821232</a></p>
+                            </div>
+                        </article>
+
+                        <form>
+                            <fieldset>
+                                <legend>Request booking</legend>
+
+                                <div>
+                                    <label for="full_name">Name</label>
+                                    <input type="text" name="full_name" id="full_name" required>
+                                </div>
+                                <div>
+                                    <label for="email">Email</label>
+                                    <input type="email" name="email" id="email" required>
+                                </div>
+
+                                <div>
+                                    <label for="enquiry">Enquiry</label>
+                                    <textarea name="enquiry" id="enquiry" rows="5" required></textarea>
+                                </div>
+                                <button type="submit">Submit</button>
+                            </fieldset>
+                        </form>
+                    </div>
+                </section>
+
+
+                <img class="conference_photo" src="imgs/conference.jpg" alt="Tristan Wede Lind at a conference">
+            </div>
+            <a href="#"><img class="up_arrow" src="imgs/up-arrow.png" alt="Up arrow"></a>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="flex logo">
+            <img src="imgs/keapublishing.png" alt="KEA logo">
+            <p>KEA publishing, Inc.</p>
+        </div>
+        <div class="icons flex">
+            <img src="imgs/twitter.png" alt="Twitter logo">
+            <img src="imgs/linkedin.png" alt="LinkedIn logo">
+            <img src="imgs/facebook.png" alt="Facebook logo">
+        </div>
+
+        <div>
+            <p>Privacy Policy</p>
+            <p>Terms of Service</p>
+            <p>Cookie Policy</p>
+        </div>
+
+        <div class="yellow_text">
+            <p>Person pictures by <a href="https://www.pexels.com/@bertellifotografia/">Matheus Bertelli</a></p>
+            <p>Book cover pictures by <a href="https://www.123rf.com/">123RF</a></p>
+            <p>SoMe icons generated with <a href="https://www.powr.io/plugins/social-media-icons/standalone">Powr.io</a>
+            </p>
+            <p>Microphone icon by <a href="https://www.freepik.com/">Freepik</a></p>
+            <p>Up arrow icon by <a href="https://www.flaticon.com/authors/yogi-aprelliyanto">Yogi Aprelliyanto</a></p>
+            <p>Texts generated by <a href="https://chat.openai.com/?model=text-davinci-002-render-sha">ChatGPT</a></p>
+        </div>
+
+        <p class="yellow_text">&#169; 2023 KEA Development</p>
+    </footer>
+</body>
+
+</html>

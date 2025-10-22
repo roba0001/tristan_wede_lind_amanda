@@ -1,0 +1,102 @@
+.page_on_tour {
+    display: flex;
+    flex-direction: column;
+
+    .tour_photo_small {
+        max-width: 100%;
+        padding: 1rem;
+    }
+
+    .tour_photo_big {
+        display: none;
+    }
+
+    #tour_info {
+        display: flex;
+        gap: 1rem;
+        flex-direction: column;
+        margin: 0 1rem;
+        font-family: var(--paragraphFont);
+        
+        section {
+            border-bottom: 1px var(--headerColor) solid;
+            padding-bottom: 1rem;
+
+            &:last-child {
+                border: none;
+                padding: 0;
+            }
+
+            .event_header {
+                display: flex;
+                gap: 0.5rem;
+                font-weight: 300;
+
+                img {
+                    padding: 0;
+                }
+            }
+
+            .event_title {
+                font-weight: bold;
+                color: var(--headerFooterBg);
+            }
+
+            .event_role {
+                font-weight: bold;
+                color: var(--btnColor);
+            }
+
+            .event_location_venue {
+                font-weight: 300;
+            }
+        }
+    }
+
+
+    a {
+        display: flex;
+        flex-direction: column;
+        .up_arrow {
+            align-self: flex-end;
+            max-width: 100%;
+            padding: 1rem;
+        }
+    }
+
+}
+
+/* ---------------- DESKTOP ----------------*/
+@media (min-width: 1024px) {
+    .page_on_tour {
+
+        .tour_photo_small {
+            display: none;
+        }
+
+        .tour_photo_big {
+            display: block;
+            width: 100%;
+            height: 25rem;
+            object-fit: cover;
+            padding: 1rem;
+        }
+
+        #tour_info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+
+            section {
+                border: 1px var(--headerColor) solid;
+                border-radius: 1rem;
+                padding: 0.75rem;
+
+                &:last-child {
+                    border: 1px var(--headerColor) solid;
+                    border-radius: 1rem;
+                    padding: 0.75rem;
+                }
+            }
+        }
+    }
+}
