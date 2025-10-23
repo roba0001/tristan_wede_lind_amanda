@@ -119,7 +119,8 @@ footer {
 
 .currentPage {
     font-size: 1.25rem;
-    color: var(--headerColor);
+    color: var(--mainBgColor);
+    text-decoration: underline;
 }
 
 
